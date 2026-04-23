@@ -84,6 +84,7 @@ left join reports
 on people.person_id = reports.person_id
 group by people.name
 having report_count = 0
+
 ;
 
 
